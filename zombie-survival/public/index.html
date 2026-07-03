@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zombie Survival</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="game-canvas"></canvas>
+
+    <div id="crosshair"></div>
+    <div id="hit-marker"></div>
+    <div id="hideout-markers"></div>
+
+    <div id="hud">
+        <div id="health-wrap">
+            <div id="health-label">HEALTH</div>
+            <div id="health-bar-bg"><div id="health-bar"></div></div>
+        </div>
+        <div id="top-right">
+            <div>Wave <span id="wave-num">1</span></div>
+            <div>Points: <span id="points-num">0</span></div>
+        </div>
+        <div id="boss-bar-wrap" class="hidden">
+            <div id="boss-name">BOSS</div>
+            <div id="boss-bar-bg"><div id="boss-bar"></div></div>
+        </div>
+        <div id="bottom-right">
+            <div id="ammo-display">12 / 90</div>
+            <div id="weapon-name">Pistol</div>
+            <div id="grenade-display">Grenades: 3</div>
+        </div>
+        <div id="wave-banner" class="hidden"></div>
+        <div id="weapon-toolbar"></div>
+    </div>
+
+    <div id="damage-numbers"></div>
+
+    <div id="blocker">
+        <div id="instructions">
+            <h1>ZOMBIE SURVIVAL</h1>
+            <p>Arrow Keys move &nbsp;|&nbsp; Space jump &nbsp;|&nbsp; Mouse look</p>
+            <p>Click to shoot &nbsp;|&nbsp; R reload &nbsp;|&nbsp; F melee &nbsp;|&nbsp; G grenade</p>
+            <p>Click below to start</p>
+        </div>
+    </div>
+
+    <div id="game-over" class="hidden">
+        <h1>YOU DIED</h1>
+        <p id="final-stats"></p>
+        <button id="restart-btn">Restart</button>
+    </div>
+
+    <div id="wave-complete" class="hidden">
+        <h2>Wave Complete</h2>
+        <p>Points: <span id="wc-points">0</span></p>
+        <div id="wc-guns"></div>
+        <button id="wc-continue">Continue</button>
+    </div>
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+    }
+    </script>
+    <script type="module" src="game.js"></script>
+</body>
+</html>

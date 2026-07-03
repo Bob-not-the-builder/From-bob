@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Tower Defense</title>
+      <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+      <div id="hud">
+          <div id="hud-left">
+              <span>Wave: <strong id="wave-num">1</strong></span>
+              <span>Gold: <strong id="gold-num">200</strong></span>
+              <span>Lives: <strong id="lives-num">20</strong></span>
+          </div>
+          <div id="hud-right">
+              <button id="start-wave">Start Wave</button>
+          </div>
+      </div>
+      <div id="tower-menu">
+          <p>Towers</p>
+          <button class="tower-btn" data-type="sniper" data-cost="50">Sniper — 50g</button>
+          <button class="tower-btn" data-type="aoe" data-cost="75">AoE Cannon — 75g</button>
+          <button class="tower-btn" data-type="slow" data-cost="60">Slow Tower — 60g</button>
+          <button class="tower-btn" data-type="lightning" data-cost="90">Chain Lightning — 90g</button>
+          <button class="tower-btn" data-type="mortar" data-cost="100">Mortar — 100g</button>
+          <button class="tower-btn" data-type="laser" data-cost="110">Laser — 110g</button>
+          <button class="tower-btn" data-type="tesla" data-cost="80">Tesla — 80g</button>
+          <button class="tower-btn" data-type="wall" data-cost="20">Wall — 20g</button>
+          <p>Units</p>
+          <button class="tower-btn" data-type="rifleman" data-cost="40">Rifleman — 40g</button>
+          <button class="tower-btn" data-type="medic" data-cost="50">Medic — 50g</button>
+          <button class="tower-btn" data-type="rocketeer" data-cost="80">Rocketeer — 80g</button>
+          <button class="tower-btn" data-type="commander-unit" data-cost="120">Commander — 120g</button>
+      </div>
+      <div id="commander-box" class="hidden">
+          <p id="commander-text"></p>
+      </div>
+      <canvas id="game-canvas"></canvas>
+      <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+      <script src="game.js"></script>
+  </body> 
+  </html>

@@ -1,0 +1,120 @@
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+  }   
+      
+  body {
+      background: #000;
+      color: #fff;
+      font-family: monospace;
+      overflow: hidden;
+  }   
+      
+  #game-canvas {
+      position: fixed;
+      top: 0;
+      left: 0; 
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+  }   
+      
+  #hud {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0; 
+      z-index: 10;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background: rgba(0,0,0,0.7);
+      border-bottom: 1px solid #333;
+  }   
+    #hud-left {
+      display: flex;
+      gap: 30px;
+      font-size: 16px;
+  }   
+
+  #hud-left strong {
+      color: #ffd700;
+  }   
+
+  #start-wave {
+      background: #e74c3c;
+      color: #fff;
+      border: none;
+      padding: 8px 20px;
+      font-family: monospace;
+      font-size: 14px;
+      cursor: pointer;
+      border-radius: 4px;
+  }   
+  
+  #start-wave:hover {
+      background: #c0392b;
+  }   
+      
+  #tower-menu {
+      position: fixed;
+      top: 50px; 
+      left: 0;
+      z-index: 10;
+      background: rgba(0,0,0,0.8);
+      border-right: 1px solid #333;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      width: 160px;
+  }   
+  ⏺ #tower-menu p {
+      color: #888;
+      font-size: 11px;
+      text-transform: uppercase;
+      margin-top: 6px;
+  }   
+      
+  .tower-btn { 
+      background: #1a1a2e;
+      color: #fff;
+      border: 1px solid #444;
+      padding: 6px 8px;
+      font-family: monospace;
+      font-size: 11px;
+      cursor: pointer;
+      border-radius: 3px;
+      text-align: left;
+  }   
+  
+  .tower-btn:hover {
+      background: #16213e;
+      border-color: #ffd700;
+  }   
+      
+  .tower-btn.selected {
+      border-color: #ffd700;
+      background: #0f3460;
+  } 
+    #commander-box {
+      position: fixed;
+      bottom: 20px;
+      left: 50%; 
+      transform: translateX(-50%);
+      z-index: 10;
+      background: rgba(0,0,0,0.9);
+      border: 1px solid #e74c3c;
+      padding: 12px 20px;
+      max-width: 500px;
+      border-radius: 4px;
+      font-size: 13px;
+      line-height: 1.5;
+  }   
+      
+  #commander-box.hidden {
+      display: none;
+  }  
+  

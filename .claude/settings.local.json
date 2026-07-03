@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import reportlab; print\\('ok'\\)\")",
+      "Bash(python3 *)",
+      "Bash(node *)",
+      "Bash(cp /Users/noahyan/Claude/zombie-survival/public/game.js /tmp/game_check2.mjs)",
+      "Bash(rm /tmp/game_check2.mjs)",
+      "Bash(ls -la ~/.claude/agents/ 2>/dev/null && echo \"---exists---\" || echo \"---does not exist---\")",
+      "Bash(cp /Users/noahyan/Claude/zombie-survival/public/game.js /tmp/game_v3_check.mjs)",
+      "Bash(rm /tmp/game_v3_check.mjs)",
+      "Bash(cp /Users/noahyan/Claude/zombie-survival/public/game.js /tmp/game_v4_check.mjs)",
+      "Bash(rm /tmp/game_v4_check.mjs)",
+      "Bash(cp /Users/noahyan/Claude/zombie-survival/public/game.js /tmp/game_final2_check.mjs)",
+      "Bash(rm /tmp/game_final2_check.mjs)",
+      "Bash(mkdir -p /Users/noahyan/Claude/.claude/agents)",
+      "Bash(cp /Users/noahyan/Claude/zombie-survival/public/game.js /tmp/game_reload_check.mjs)",
+      "Bash(rm /tmp/game_reload_check.mjs)",
+      "Bash(wc -l /private/tmp/claude-501/-Users-noahyan-Claude/5f9b9bf0-6f05-415f-87c3-532b18a3381e/tasks/aaa1297bd9ed6737a.output)",
+      "Bash(cp public/game.js /tmp_check.mjs)",
+      "Bash(rm -f /tmp_check.mjs)",
+      "Read(//Users/noahyan/.claude/agents/**)",
+      "Read(//Users/noahyan/**)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(lsof -i :3001 -sTCP:LISTEN)",
+      "Bash(kill 32736)",
+      "Bash(lsof -i :3001 -sTCP:LISTEN -n -P)",
+      "Bash(kill 59903)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:3001 --max-time 5)",
+      "Bash(npm ls *)",
+      "Bash(find / -path /proc -prune -o -name \"three\" -type d -print)"
+    ]
+  }
+}
